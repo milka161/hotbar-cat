@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "hotbarcat",
+  "version": "${version}",
+  "name": "Hotbar Cat",
+  "description": "A small pixel cat that lives on your hotbar. It sleeps at night, begs for fish and jumps when you get hurt. Client only.",
+  "authors": [
+    "milka161"
+  ],
+  "contact": {
+    "sources": "https://github.com/milka161/hotbar-cat"
+  },
+  "license": "MIT",
+  "icon": "assets/hotbarcat/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "hotbarcat.HotbarCat"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
