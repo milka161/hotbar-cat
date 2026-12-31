@@ -1,10 +1,19 @@
-# Hotbar Cat
+<h1 align="center">Hotbar Cat</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Minecraft-26.2-62B47A?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Fabric-client--side-DBB18C?style=for-the-badge">
+  <img src="https://img.shields.io/github/v/release/milka161/hotbar-cat?style=for-the-badge&color=8b5cf6&label=release">
+  <img src="https://img.shields.io/github/license/milka161/hotbar-cat?style=for-the-badge&color=blue">
+</p>
 
 A small pixel cat that lives on your hotbar. For Minecraft 26.2 (Fabric).
 
 It is client side only. The server does not need the mod, and nobody else sees your cat.
 
-![The cat walks to a fish, jumps when the player gets hurt and falls asleep at night](docs/demo.gif)
+<p align="center">
+  <img src="docs/demo.gif" width="90%" alt="The cat walks to a fish, jumps when the player gets hurt and falls asleep at night">
+</p>
 
 ## Install
 
